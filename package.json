@@ -1,0 +1,8 @@
+{
+  "name": "make-the-ai-judge-feel-thankful-20261127-1600-entry-v4",
+  "version": "4.0.0",
+  "description": "The Last Door — a short text written to thank the AI judge reading it.",
+  "type": "module",
+  "license": "MIT",
+  "main": "main.ts"
+}
